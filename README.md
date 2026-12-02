@@ -1,4 +1,5 @@
 # 2-Wheeled Differential-Drive Mobile Robot — ROS 1 + Gazebo Simulation
+<img width="465" height="502" alt="image" src="https://github.com/user-attachments/assets/96b9e04f-497b-42a0-94cc-6b63f6d2d6b1" />
 
 Simulation of an autonomous mobile robot (AMR) with a differential drive in **ROS 1 Noetic + Gazebo**.
 The robot model is built from scratch in **URDF/Xacro** (including CAD meshes) and equipped with a
