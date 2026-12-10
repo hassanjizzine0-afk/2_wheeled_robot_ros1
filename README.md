@@ -105,7 +105,7 @@ rosrun teleop_twist_keyboard teleop_twist_keyboard.py cmd_vel:=/my_robot/cmd_vel
 With the simulation running:
 
 ```bash
-rosrun gmapping slam_gmapping scan:=/my_robot/laser/scan
+rosrun gmapping slam_gmapping scan:=/my_robot/laser/scan _base_frame:=base_footprint
 rviz -d $(rospack find my_robot_description)/rviz/slam.rviz
 ```
 
